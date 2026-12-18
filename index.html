@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Tanmay Siddhapure, Software Engineer focused on Backend and Python development.">
+  <title>Tanmay Siddhapure | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">Tanmay<span>.</span></a>
+    <button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">Hello, I am</p>
+      <h1>Tanmay Siddhapure</h1>
+      <p class="tagline">Software Engineer focused on Backend and Python development.</p>
+      <div class="actions">
+        <a href="#projects" class="button primary">View my work</a>
+        <a href="#contact" class="button">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About</h2>
+      <p>I am a Computer Science undergraduate with hands-on experience designing and building backend systems in Python, SQL and JavaScript. I independently ship working end-to-end applications and compete in national-level hackathons. I have a strong foundation in Data Structures and Algorithms, with a focus on backend development and scalable software systems.</p>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>C</li></ul>
+        </div>
+        <div>
+          <h3>Backend and Databases</h3>
+          <ul class="tags"><li>Node.js</li><li>Django / Flask</li><li>SQL / Database Management</li></ul>
+        </div>
+        <div>
+          <h3>Web</h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div>
+          <h3>Core and Tools</h3>
+          <ul class="tags"><li>Data Structures and Algorithms</li><li>Git / GitHub</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Movie Ticket Booking System</h3>
+          <ul class="bullets">
+            <li>Full-stack booking system with an admin panel to manage movie listings and seat inventory in real time.</li>
+            <li>7-minute seat reservation window that locks seats during payment and prevents double bookings across concurrent users.</li>
+            <li>SQL-backed data layer for bookings, users and live inventory.</li>
+          </ul>
+          <p class="stack">Python · SQL · 2025</p>
+        </article>
+        <article class="card">
+          <h3>SafeRoute</h3>
+          <ul class="bullets">
+            <li>Route planning app for Nashik that scores routes using crime statistics, reported incidents and nearby emergency facilities.</li>
+            <li>User authentication, journey management, incident reporting, SOS alerts and emergency location sharing.</li>
+            <li>Admin dashboard for incident reports and safety information.</li>
+          </ul>
+          <p class="stack">Node.js · Express · PostgreSQL · Leaflet.js · OSRM · Socket.IO · JWT</p>
+        </article>
+        <article class="card">
+          <h3>J.A.R.V.I.S.</h3>
+          <ul class="bullets">
+            <li>Voice-controlled personal desktop assistant that automates laptop and internet tasks.</li>
+            <li>Sends emails, plays music and videos, and fetches news through APIs.</li>
+            <li>Modular design for adding new productivity tasks.</li>
+          </ul>
+          <p class="stack">Python · Speech Recognition · Text-to-Speech · APIs</p>
+        </article>
+        <article class="card">
+          <h3>SentinelSOC <span class="badge">In progress</span></h3>
+          <ul class="bullets">
+            <li>Security operations platform to monitor Windows endpoints, detect suspicious activity and manage incidents.</li>
+            <li>Integrates Wazuh and Sysmon, with threat intelligence, MITRE ATT&amp;CK mapping and security reports in an interactive dashboard.</li>
+          </ul>
+          <p class="stack">Python · FastAPI · React · TypeScript · PostgreSQL · Docker</p>
+        </article>
+      </div>
+
+      <h3 class="subhead">More projects</h3>
+      <div class="grid">
+        <article class="card">
+          <h3>Pune Tourist Assistant</h3>
+          <p>AI chatbot with three-tier intent detection, metro routing, Hindi and Marathi support and a senior citizen mode.</p>
+          <p class="stack">Python · Keras · SQLite</p>
+        </article>
+        <article class="card">
+          <h3>Image Gallery</h3>
+          <p>Responsive gallery with category filters, a lightbox and image effects.</p>
+          <p class="stack">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="card">
+          <h3>Calculator</h3>
+          <p>Calculator with live results and keyboard support.</p>
+          <p class="stack">HTML · CSS · JavaScript</p>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/Tanmaysid14" target="_blank" rel="noopener">See my code on GitHub &rarr;</a></p>
+    </section>
+
+    <section id="resume" class="section reveal">
+      <h2>Resume</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Education</h3>
+          <p>Bachelor of Science in Computer Science<br>K.T.H.M. College, Nashik, Maharashtra<br>Jul 2024 to present</p>
+        </article>
+        <article class="card">
+          <h3>Hackathons and programs</h3>
+          <ul class="bullets">
+            <li><strong>UIDAI Hackathon:</strong> selected for a national-level hackathon on innovative technology solutions.</li>
+            <li><strong>AWS AI for Bharat:</strong> built AI solution concepts for Indian-language applications in an invite-based hackathon.</li>
+            <li><strong>Google Arcade:</strong> completed hands-on Google Cloud labs and challenges.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="more"><a href="resume.pdf" class="button primary" download="Tanmay-Siddhapure-Resume.pdf">Download resume</a></p>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p>Based in Nashik, Maharashtra, India. I am open to backend and Python development opportunities.</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:tanmaysiddhapure52@gmail.com">tanmaysiddhapure52@gmail.com</a></li>
+        <li>Phone: <a href="tel:+917498097520">7498097520</a></li>
+      </ul>
+      <div class="actions">
+        <a href="mailto:tanmaysiddhapure52@gmail.com" class="button primary">Email me</a>
+        <a href="https://www.linkedin.com/in/tanmay-siddhapure" class="button" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Tanmaysid14" class="button" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Tanmay Siddhapure</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
