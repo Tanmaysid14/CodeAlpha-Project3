@@ -1,6 +1,10 @@
-# CodeAlpha_Portfolio
+# TASK 3: Build Your Own Portfolio Site 
 
-A responsive personal portfolio built with HTML, CSS and JavaScript (CodeAlpha Frontend Development, Task 3).
+- Design a personal portfolio using HTML, CSS and optional JS. 
+- Showcase your skills, projects, resume and contact info. 
+- Use a clean, responsive layout with sections for About, Projects, etc. 
+- Add smooth scroll, animations and hover effects. 
+- Bonus: Deploy it on GitHub Pages or Netlify. 
 
 ## Features
 - About, Skills, Projects, Resume and Contact sections
