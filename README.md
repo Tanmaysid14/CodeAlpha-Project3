@@ -4,7 +4,7 @@
 - Showcase your skills, projects, resume and contact info. 
 - Use a clean, responsive layout with sections for About, Projects, etc. 
 - Add smooth scroll, animations and hover effects. 
-- Bonus: Deploy it on GitHub Pages or Netlify. 
+- Bonus: Deploy it on GitHub Pages or Netlify
 
 ## Features
 - About, Skills, Projects, Resume and Contact sections
